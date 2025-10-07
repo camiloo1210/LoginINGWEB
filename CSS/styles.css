@@ -1,0 +1,38 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 2px;
+  grid-auto-rows: minmax(100vh, auto);
+}
+.one {
+  grid-column: 1 ;
+  background-color: #005BE0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.two {
+  grid-column: 2 / 2;
+  background-color: #F6F6F6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.two > div {
+    text-align: center;
+}
+.form-example input[type="email"],
+.form-example input[type="password"],
+.form-example input[type="submit"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+.form-example h3 {
+    text-align: left;
+    margin-bottom: 0;
+}
